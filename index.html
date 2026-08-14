@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT Amungme Mulia Abadi | Jasa Satpam &amp; Outsourcing Timika</title>
+<meta name="description" content="PT Amungme Mulia Abadi adalah perusahaan jasa Satpam, pengamanan, dan outsourcing di Timika, Kabupaten Mimika, Papua Tengah, dengan pemberdayaan Orang Asli Papua.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0B1C2C;
+    --navy-2:#122A40;
+    --cloud:#F4F1E9;
+    --gold:#C79A4B;
+    --gold-dim:#9B7A3A;
+    --forest:#2F5233;
+    --ink:#0B1C2C;
+    --line:rgba(244,241,233,0.14);
+    --line-dark:rgba(11,28,44,0.12);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Manrope',sans-serif;
+    background:var(--cloud);
+    color:var(--navy);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    line-height:1.08;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;
+    color:var(--gold-dim);font-weight:700;
+  }
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:var(--gold);display:inline-block;}
+  section{padding:110px 0;}
+  @media(max-width:768px){section{padding:72px 0;}}
+
+  /* NAV */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(11,28,44,0.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:var(--max);margin:0 auto;padding:16px 28px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .brand{display:flex;align-items:center;gap:12px;color:var(--cloud);}
+  .brand-mark{
+    width:40px;height:40px;border-radius:8px;
+    background:linear-gradient(155deg,var(--gold),var(--gold-dim));
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces',serif;font-weight:700;color:var(--navy);font-size:0.95rem;
+    flex-shrink:0;
+  }
+  .brand-text{line-height:1.15;}
+  .brand-text strong{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:0.98rem;}
+  .brand-text span{display:block;font-size:0.7rem;color:rgba(244,241,233,0.6);letter-spacing:0.03em;}
+  nav.links{display:flex;gap:30px;}
+  nav.links a{color:rgba(244,241,233,0.8);font-size:0.88rem;font-weight:600;transition:color .2s;}
+  nav.links a:hover{color:var(--gold);}
+  .nav-cta{
+    background:var(--gold);color:var(--navy);padding:10px 20px;border-radius:100px;
+    font-weight:700;font-size:0.85rem;white-space:nowrap;
+  }
+  .burger{display:none;background:none;border:none;color:var(--cloud);font-size:1.5rem;cursor:pointer;}
+  @media(max-width:900px){
+    nav.links{display:none;}
+    .nav-cta{display:none;}
+    .burger{display:block;}
+  }
+
+  /* HERO */
+  .hero{
+    position:relative;padding:170px 0 100px;
+    background:radial-gradient(ellipse at 20% -10%, #16334D 0%, var(--navy) 55%);
+    color:var(--cloud);overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(244,241,233,0.035) 0 1px, transparent 1px 90px);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;align-items:center;position:relative;}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;}}
+  .hero h1{font-size:clamp(2.4rem,4.6vw,3.6rem);margin:18px 0 20px;color:var(--cloud);}
+  .hero h1 em{font-style:normal;color:var(--gold);}
+  .hero p.lead{font-size:1.08rem;color:rgba(244,241,233,0.78);max-width:520px;margin-bottom:34px;}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px;}
+  .btn{
+    padding:14px 26px;border-radius:100px;font-weight:700;font-size:0.92rem;
+    display:inline-flex;align-items:center;gap:8px;transition:transform .2s, background .2s;
+  }
+  .btn-primary{background:var(--gold);color:var(--navy);}
+  .btn-primary:hover{transform:translateY(-2px);background:#d9ac5b;}
+  .btn-ghost{border:1px solid rgba(244,241,233,0.3);color:var(--cloud);}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold);}
+  .hero-tag{font-size:0.8rem;color:rgba(244,241,233,0.55);}
+  .hero-media{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);}
+  .hero-media img{width:100%;height:420px;object-fit:cover;}
+  .hero-media::before{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(11,28,44,0) 40%, rgba(11,28,44,0.65) 100%);
+  }
+
+  .stats-strip{
+    position:relative;background:var(--navy-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  }
+  .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;}
+  .stat{padding:34px 28px;border-right:1px solid var(--line);color:var(--cloud);}
+  .stat:last-child{border-right:none;}
+  .stat .num{font-family:'Fraunces',serif;font-size:1.9rem;color:var(--gold);}
+  .stat p{font-size:0.85rem;color:rgba(244,241,233,0.7);margin-top:4px;}
+  @media(max-width:700px){.stats-grid{grid-template-columns:1fr;}.stat{border-right:none;border-bottom:1px solid var(--line);}}
+
+  /* ABOUT */
+  .about{background:var(--cloud);}
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;align-items:start;}
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr;}}
+  .about h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:14px 0 22px;}
+  .about-body p{color:#3c4a56;margin-bottom:16px;max-width:560px;}
+  .about-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--forest);margin-top:8px;border-bottom:2px solid var(--forest);padding-bottom:2px;}
+
+  /* SERVICES */
+  .services{background:var(--navy);color:var(--cloud);}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px;flex-wrap:wrap;}
+  .section-head h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-top:14px;max-width:600px;}
+  .section-head p{color:rgba(244,241,233,0.65);max-width:360px;}
+  .services .section-head p{color:rgba(244,241,233,0.6);}
+  .about .section-head p{color:#5b6a76;}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  @media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.svc-grid{grid-template-columns:1fr;}}
+  .svc-card{background:var(--navy);padding:34px 28px;transition:background .25s;}
+  .svc-card:hover{background:var(--navy-2);}
+  .svc-num{font-family:'Fraunces',serif;color:var(--gold-dim);font-size:0.85rem;letter-spacing:0.06em;}
+  .svc-card h3{font-size:1.12rem;margin:14px 0 10px;color:var(--cloud);font-weight:600;}
+  .svc-card p{font-size:0.9rem;color:rgba(244,241,233,0.62);}
+
+  /* WHY / LEADERSHIP */
+  .why{background:var(--cloud);}
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+  @media(max-width:900px){.why-grid{grid-template-columns:1fr;}}
+  .why-media{border-radius:16px;overflow:hidden;}
+  .why-media img{width:100%;height:380px;object-fit:cover;}
+  .why h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:14px 0 18px;}
+  .why p.intro{color:#3c4a56;margin-bottom:26px;}
+  .why-points{display:grid;gap:18px;}
+  .why-point{display:flex;gap:16px;}
+  .why-point .dot{width:8px;height:8px;border-radius:50%;background:var(--forest);margin-top:8px;flex-shrink:0;}
+  .why-point h4{font-size:1rem;margin-bottom:4px;}
+  .why-point p{font-size:0.9rem;color:#5b6a76;}
+
+  /* GALLERY */
+  .gallery{background:var(--navy-2);color:var(--cloud);}
+  .gallery .section-head p{color:rgba(244,241,233,0.6);}
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  @media(max-width:900px){.gal-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.gal-grid{grid-template-columns:1fr;}}
+  .gal-item{border-radius:12px;overflow:hidden;position:relative;background:var(--navy);}
+  .gal-item img{width:100%;height:230px;object-fit:cover;transition:transform .4s;}
+  .gal-item:hover img{transform:scale(1.06);}
+  .gal-cap{padding:14px 16px;font-size:0.85rem;color:rgba(244,241,233,0.75);}
+
+  /* SECTORS */
+  .sectors{background:var(--cloud);}
+  .sector-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;}
+  .sector-pill{
+    padding:12px 22px;border:1px solid var(--line-dark);border-radius:100px;
+    font-size:0.9rem;font-weight:600;color:var(--navy);background:#fff;
+  }
+
+  /* CARA KERJA */
+  .proses{background:var(--navy);color:var(--cloud);}
+  .proses .section-head p{color:rgba(244,241,233,0.6);}
+  .proses-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+  @media(max-width:900px){.proses-grid{grid-template-columns:1fr 1fr;gap:36px 24px;}}
+  @media(max-width:600px){.proses-grid{grid-template-columns:1fr;}}
+  .proses-step{position:relative;padding-right:28px;}
+  .proses-step .step-num{font-family:'Fraunces',serif;font-size:2.1rem;color:var(--gold);opacity:0.9;}
+  .proses-step h3{font-size:1.05rem;margin:14px 0 8px;color:var(--cloud);}
+  .proses-step p{font-size:0.88rem;color:rgba(244,241,233,0.6);}
+
+  /* NILAI */
+  .nilai{background:var(--cloud);}
+  .nilai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px;}
+  @media(max-width:900px){.nilai-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:600px){.nilai-grid{grid-template-columns:1fr;}}
+  .nilai-card{border-top:3px solid var(--forest);padding-top:18px;}
+  .nilai-card .n{font-family:'Fraunces',serif;color:var(--gold-dim);font-size:0.85rem;}
+  .nilai-card h3{font-size:1.1rem;margin:10px 0 8px;}
+  .nilai-card p{font-size:0.88rem;color:#5b6a76;}
+
+  /* KONTAK */
+  .kontak{background:var(--navy);color:var(--cloud);}
+  .kontak-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;}
+  @media(max-width:900px){.kontak-grid{grid-template-columns:1fr;}}
+  .kontak h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:14px 0 18px;}
+  .kontak > .kontak-grid > div:first-child p.lead{color:rgba(244,241,233,0.65);margin-bottom:36px;max-width:420px;}
+  .info-list{display:grid;gap:22px;}
+  .info-item span.label{display:block;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold-dim);margin-bottom:6px;font-weight:700;}
+  .info-item div.val{font-size:0.98rem;color:var(--cloud);}
+  .info-item a{color:var(--cloud);border-bottom:1px solid rgba(244,241,233,0.3);}
+  .info-item a:hover{color:var(--gold);border-color:var(--gold);}
+
+  form.contact-form{background:var(--navy-2);border:1px solid var(--line);border-radius:16px;padding:36px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  @media(max-width:560px){.form-row{grid-template-columns:1fr;}}
+  .form-field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;}
+  .form-field label{font-size:0.78rem;color:rgba(244,241,233,0.6);}
+  .form-field input, .form-field select, .form-field textarea{
+    background:rgba(244,241,233,0.06);border:1px solid var(--line);border-radius:8px;
+    padding:12px 14px;color:var(--cloud);font-family:'Manrope',sans-serif;font-size:0.92rem;
+  }
+  .form-field input:focus, .form-field select:focus, .form-field textarea:focus{
+    outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold);
+  }
+  .form-field select option{color:#000;}
+  .form-submit{
+    width:100%;background:var(--gold);color:var(--navy);border:none;border-radius:100px;
+    padding:15px;font-weight:700;font-size:0.95rem;cursor:pointer;transition:background .2s;
+  }
+  .form-submit:hover{background:#d9ac5b;}
+  .form-note{font-size:0.76rem;color:rgba(244,241,233,0.45);margin-top:12px;text-align:center;}
+
+  /* FOOTER */
+  footer{background:#081420;color:rgba(244,241,233,0.7);padding:64px 0 28px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:48px;}
+  @media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:500px){.footer-grid{grid-template-columns:1fr;}}
+  .footer-grid h4{font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--gold-dim);margin-bottom:16px;}
+  .footer-grid a, .footer-grid p{display:block;font-size:0.88rem;color:rgba(244,241,233,0.65);margin-bottom:10px;}
+  .footer-grid a:hover{color:var(--gold);}
+  .footer-bottom{
+    border-top:1px solid var(--line);padding-top:26px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    font-size:0.8rem;color:rgba(244,241,233,0.4);
+  }
+
+  ::selection{background:var(--gold);color:var(--navy);}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#beranda" class="brand">
+      <span class="brand-mark">AMA</span>
+      <span class="brand-text">
+        <strong>PT. Amungme Mulia Abadi</strong>
+        <span>Outsourcing &amp; Jasa Pengamanan</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#dokumentasi">Dokumentasi</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a href="#kontak" class="nav-cta">Hubungi Kami</a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.links').style.display = document.querySelector('.links').style.display==='flex'?'none':'flex'; document.querySelector('.links').style.cssText+='flex-direction:column;position:fixed;top:70px;right:20px;background:#0B1C2C;padding:20px 26px;border-radius:12px;border:1px solid rgba(244,241,233,0.14);'">&#9776;</button>
+  </div>
+</header>
+
+<section class="hero" id="beranda">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Outsourcing &amp; Jasa Pengamanan — Timika</span>
+      <h1>Keamanan Profesional,<br><em>Bertumbuh Bersama Papua</em></h1>
+      <p class="lead">Mitra terpercaya untuk layanan pengamanan dan tenaga kerja profesional yang disiplin, humanis, dan berakar di Tanah Papua.</p>
+      <div class="btn-row">
+        <a href="#kontak" class="btn btn-primary">Konsultasikan Kebutuhan ↗</a>
+        <a href="#layanan" class="btn btn-ghost">Lihat Layanan ↓</a>
+      </div>
+      <span class="hero-tag">Berbasis di Timika, Papua Tengah</span>
+    </div>
+    <div class="hero-media">
+      <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/hero-security.png" alt="Personel keamanan PT Amungme Mulia Abadi">
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="wrap stats-grid">
+    <div class="stat"><span class="num">01</span><p><strong style="color:var(--cloud)">Tenaga Terpilih</strong><br>Personel diseleksi dan dibina untuk menjalankan tugas secara profesional.</p></div>
+    <div class="stat"><span class="num">24/7</span><p><strong style="color:var(--cloud)">Respons &amp; Pengawasan</strong><br>Pola kerja disusun agar layanan tetap sigap, terukur, dan terkendali.</p></div>
+    <div class="stat"><span class="num">OAP</span><p><strong style="color:var(--cloud)">Pemberdayaan Papua</strong><br>Berkomitmen mengembangkan tenaga kerja lokal Orang Asli Papua.</p></div>
+  </div>
+</div>
+
+<section class="about" id="tentang">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">Tentang Kami</span>
+        <h2>Pengamanan yang memahami manusia, tempat, dan tanggung jawab.</h2>
+      </div>
+      <div class="about-body">
+        <p>PT. Amungme Mulia Abadi adalah perusahaan lokal berbasis di Timika yang didirikan dan dipimpin oleh pengusaha lokal putra asli Suku Amungme dari Kabupaten Mimika.</p>
+        <p>Kami berfokus pada jasa pengamanan dan penyediaan tenaga outsourcing, serta berkomitmen pada pemberdayaan Orang Asli Papua melalui kesempatan kerja, pembinaan, dan pengembangan kompetensi.</p>
+        <p>Kami hadir untuk membantu instansi dan perusahaan menciptakan lingkungan kerja yang aman, tertib, dan nyaman melalui personel yang siap tugas, sistem kerja yang jelas, serta pengawasan lapangan yang berkelanjutan.</p>
+        <a href="#kontak" class="about-link">Kenali komitmen kami →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="layanan">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Layanan Utama</span>
+        <h2>Solusi operasional yang dibangun sesuai kebutuhan klien.</h2>
+      </div>
+      <p>Dari penempatan personel hingga evaluasi rutin, setiap layanan dirancang untuk mendukung keamanan dan kelancaran operasional.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <span class="svc-num">01 ↗</span>
+        <h3>Penyediaan Tenaga Satpam</h3>
+        <p>Rekrutmen, penempatan, pembinaan, dan pengelolaan personel keamanan sesuai karakter serta risiko lokasi kerja.</p>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">02 ↗</span>
+        <h3>Manajemen Pengamanan</h3>
+        <p>Pengaturan pos, pola jaga, patroli, kontrol akses, serah terima tugas, dan koordinasi pengamanan terpadu.</p>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">03 ↗</span>
+        <h3>SOP &amp; Rencana Pengamanan</h3>
+        <p>Penyusunan prosedur, instruksi kerja, alur pelaporan, serta rencana pengamanan yang terukur dan mudah diterapkan.</p>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">04 ↗</span>
+        <h3>Pengawasan &amp; Pelaporan</h3>
+        <p>Supervisi lapangan, briefing rutin, pencatatan kejadian, evaluasi kinerja, dan laporan berkala kepada klien.</p>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">05 ↗</span>
+        <h3>Kesiapsiagaan Darurat</h3>
+        <p>Dukungan respons awal, pengendalian area, komunikasi insiden, dan koordinasi dengan pihak terkait.</p>
+      </div>
+      <div class="svc-card">
+        <span class="svc-num">06 ↗</span>
+        <h3>Outsourcing Tenaga Pendukung</h3>
+        <p>Penyediaan tenaga kerja operasional pilihan untuk mendukung kebutuhan fasilitas, layanan, dan kegiatan perusahaan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap why-grid">
+    <div class="why-media">
+      <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/team-briefing.png" alt="Tim profesional lokal sedang melakukan briefing operasional">
+    </div>
+    <div>
+      <span class="eyebrow">Kekuatan Lokal, Standar Profesional</span>
+      <h2>Kami menjaga aset sekaligus membangun kepercayaan.</h2>
+      <p class="intro">Dipimpin oleh Oteanus Hagabal, praktisi yang telah mengikuti Gada Utama, perusahaan mengembangkan pengelolaan pengamanan yang tertib, responsif, dan selaras dengan kebutuhan dunia usaha di Papua.</p>
+      <div class="why-points">
+        <div class="why-point"><span class="dot"></span><div><h4>Berorientasi pada klien</h4><p>Rencana kerja menyesuaikan risiko dan aktivitas setiap lokasi.</p></div></div>
+        <div class="why-point"><span class="dot"></span><div><h4>Administrasi tertib</h4><p>SOP, logbook, laporan, dan evaluasi menjadi bagian dari layanan.</p></div></div>
+        <div class="why-point"><span class="dot"></span><div><h4>Pengalaman lingkungan layanan publik</h4><p>Memahami kebutuhan pengamanan fasilitas yang aktif melayani masyarakat.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="dokumentasi">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Dokumentasi Operasional</span>
+        <h2>Hadir, siaga, dan terus meningkatkan kesiapan personel.</h2>
+      </div>
+      <p>Dokumentasi kegiatan pengamanan, briefing, pengawasan akses, dan pembekalan personel PT. Amungme Mulia Abadi di RSUD Mimika.</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-personnel-briefing.jpg" alt="Briefing personel Satpam PT. Amungme Mulia Abadi di RSUD Mimika">
+        <div class="gal-cap">Briefing personel sebelum penugasan</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-icu-security.jpg" alt="Personel Satpam PT. Amungme Mulia Abadi berjaga di area ICU RSUD Mimika">
+        <div class="gal-cap">Pengamanan area ICU RSUD Mimika</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-training-session.jpg" alt="Personel mengikuti pembekalan keselamatan kerja di RSUD Mimika">
+        <div class="gal-cap">Pembekalan keselamatan dan kesehatan kerja</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-safety-training.jpg" alt="Kegiatan orientasi personel pengamanan di ruang pertemuan RSUD Mimika">
+        <div class="gal-cap">Orientasi dan peningkatan kesiapsiagaan</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-security-post.jpg" alt="Personel Satpam PT. Amungme Mulia Abadi melakukan penjagaan pos">
+        <div class="gal-cap">Penjagaan pos dan area fasilitas</div>
+      </div>
+      <div class="gal-item">
+        <img src="https://amungme-mulia-abadi.otehagabal.chatgpt.site/images/gallery/rsud-access-control.jpg" alt="Personel Satpam mengawasi akses masuk fasilitas RSUD Mimika">
+        <div class="gal-cap">Pengawasan akses masuk fasilitas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sectors">
+  <div class="wrap">
+    <span class="eyebrow">Sektor yang Kami Layani</span>
+    <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:14px;">Siap mendukung berbagai lingkungan operasional.</h2>
+    <div class="sector-list">
+      <span class="sector-pill">Fasilitas kesehatan</span>
+      <span class="sector-pill">Perkantoran</span>
+      <span class="sector-pill">Pertambangan</span>
+      <span class="sector-pill">Pergudangan &amp; logistik</span>
+      <span class="sector-pill">Hotel &amp; properti</span>
+      <span class="sector-pill">Lembaga pendidikan</span>
+    </div>
+  </div>
+</section>
+
+<section class="proses" id="cara-kerja">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Cara Kerja</span>
+        <h2>Dari kebutuhan menjadi sistem pengamanan yang berjalan.</h2>
+      </div>
+      <p>Proses sederhana, komunikasi jelas, dan ruang evaluasi terbuka membantu kami menjaga mutu layanan dari awal hingga seterusnya.</p>
+    </div>
+    <div class="proses-grid">
+      <div class="proses-step">
+        <span class="step-num">01</span>
+        <h3>Survei Kebutuhan</h3>
+        <p>Kami memetakan lokasi, aktivitas, pola ancaman, jam operasional, dan ekspektasi layanan.</p>
+      </div>
+      <div class="proses-step">
+        <span class="step-num">02</span>
+        <h3>Rencana Penugasan</h3>
+        <p>Kami menyusun komposisi personel, pos, shift, SOP, peralatan, dan jalur koordinasi.</p>
+      </div>
+      <div class="proses-step">
+        <span class="step-num">03</span>
+        <h3>Mobilisasi Personel</h3>
+        <p>Personel diseleksi, dibekali orientasi, dan ditempatkan sesuai standar tugas yang disepakati.</p>
+      </div>
+      <div class="proses-step">
+        <span class="step-num">04</span>
+        <h3>Kontrol &amp; Evaluasi</h3>
+        <p>Kinerja diawasi melalui supervisi, laporan rutin, evaluasi, dan perbaikan berkelanjutan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nilai">
+  <div class="wrap">
+    <span class="eyebrow">Nilai Layanan</span>
+    <h2 style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:14px;">Empat prinsip dalam setiap penugasan.</h2>
+    <div class="nilai-grid">
+      <div class="nilai-card"><span class="n">01</span><h3>Disiplin</h3><p>Setiap tugas dijalankan berdasarkan pembagian kerja, instruksi, dan rantai komando yang jelas.</p></div>
+      <div class="nilai-card"><span class="n">02</span><h3>Humanis</h3><p>Pengamanan dilakukan dengan komunikasi yang sopan, tegas, dan menghormati setiap orang.</p></div>
+      <div class="nilai-card"><span class="n">03</span><h3>Terukur</h3><p>Aktivitas lapangan dicatat, diawasi, dilaporkan, dan dievaluasi bersama klien.</p></div>
+      <div class="nilai-card"><span class="n">04</span><h3>Berakar di Papua</h3><p>Kami tumbuh bersama masyarakat lokal melalui pemberdayaan dan pengembangan tenaga kerja OAP.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="kontak" id="kontak">
+  <div class="wrap kontak-grid">
+    <div>
+      <span class="eyebrow">Mari Berdiskusi</span>
+      <h2>Apa kebutuhan pengamanan atau tenaga kerja Anda?</h2>
+      <p class="lead">Ceritakan lokasi, jumlah personel, pola kerja, dan kebutuhan operasional Anda. Tim kami akan membantu menyiapkan pendekatan layanan yang sesuai.</p>
+      <div class="info-list">
+        <div class="info-item"><span class="label">Wilayah layanan</span><div class="val">Timika &amp; wilayah Papua Tengah</div></div>
+        <div class="info-item"><span class="label">Email administrasi</span><div class="val"><a href="mailto:amungmemuliaabadi@gmail.com">amungmemuliaabadi@gmail.com</a></div></div>
+        <div class="info-item"><span class="label">Telepon</span><div class="val"><a href="tel:+6281311997787">0813 1199 7787</a></div></div>
+        <div class="info-item"><span class="label">Alamat kantor</span><div class="val">Jln. Kesehatan RT 010, Timika Indah, Mimika Baru, Kabupaten Mimika, Papua Tengah</div></div>
+        <div class="info-item"><span class="label">Pimpinan perusahaan</span><div class="val">Oteanus Hagabal — Direktur Utama</div></div>
+      </div>
+    </div>
+    <div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-field"><label for="nama">Nama</label><input type="text" id="nama" required></div>
+          <div class="form-field"><label for="instansi">Perusahaan / Instansi</label><input type="text" id="instansi"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-field"><label for="email">Email</label><input type="email" id="email" required></div>
+          <div class="form-field"><label for="wa">Nomor WhatsApp</label><input type="tel" id="wa"></div>
+        </div>
+        <div class="form-field">
+          <label for="layanan-select">Layanan yang dibutuhkan</label>
+          <select id="layanan-select">
+            <option value="">Pilih layanan</option>
+            <option>Penyediaan tenaga Satpam</option>
+            <option>Manajemen pengamanan</option>
+            <option>SOP &amp; rencana pengamanan</option>
+            <option>Outsourcing tenaga pendukung</option>
+            <option>Lainnya</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" rows="4"></textarea>
+        </div>
+        <button type="submit" class="form-submit">Kirim Permintaan ↗</button>
+        <p class="form-note">Tombol akan membuka aplikasi email Anda untuk mengirimkan data konsultasi.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="color:var(--cloud);margin-bottom:14px;">
+          <span class="brand-mark">AMA</span>
+          <span class="brand-text"><strong>PT. Amungme Mulia Abadi</strong><span>Outsourcing &amp; Jasa Pengamanan</span></span>
+        </div>
+        <p style="max-width:280px;">Mitra jasa pengamanan dan tenaga outsourcing profesional yang tumbuh dari Timika, Papua Tengah.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#dokumentasi">Dokumentasi</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+      </div>
+      <div>
+        <h4>Layanan</h4>
+        <a href="#layanan">Tenaga Satpam</a>
+        <a href="#layanan">Manajemen Pengamanan</a>
+        <a href="#layanan">Tenaga Pendukung</a>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <a href="mailto:amungmemuliaabadi@gmail.com">amungmemuliaabadi@gmail.com</a>
+        <a href="tel:+6281311997787">0813 1199 7787</a>
+        <p>Jln. Kesehatan RT 010, Timika Indah, Mimika Baru, Kabupaten Mimika</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 PT. Amungme Mulia Abadi. Hak cipta dilindungi.</span>
+      <span>Profesional &bull; Humanis &bull; Berakar di Papua</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const nama = document.getElementById('nama').value;
+  const instansi = document.getElementById('instansi').value;
+  const email = document.getElementById('email').value;
+  const wa = document.getElementById('wa').value;
+  const layanan = document.getElementById('layanan-select').value;
+  const pesan = document.getElementById('pesan').value;
+
+  const subject = encodeURIComponent('Permintaan Konsultasi - ' + nama);
+  const body = encodeURIComponent(
+    'Nama: ' + nama + '\n' +
+    'Perusahaan/Instansi: ' + instansi + '\n' +
+    'Email: ' + email + '\n' +
+    'No. WhatsApp: ' + wa + '\n' +
+    'Layanan dibutuhkan: ' + layanan + '\n\n' +
+    'Pesan:\n' + pesan
+  );
+  window.location.href = 'mailto:amungmemuliaabadi@gmail.com?subject=' + subject + '&body=' + body;
+});
+</script>
+
+</body>
+</html>
